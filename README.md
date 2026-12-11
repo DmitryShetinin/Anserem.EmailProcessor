@@ -169,17 +169,26 @@ Anserem.EmailProcessor/
 ### Сборка, тесты и запуск — одной командой
 
 ```bash
-dotnet build && dotnet test Tests/Anserem.EmailProcessor.Tests.csproj && dotnet run
+dotnet build && dotnet test && dotnet run --project Anserem.EmailProcessor.csproj
 ```
 
 ### Или по шагам
 
 ```bash
 # из корня репозитория
+
+# собрать всё решение (основной проект + тестовый)
 dotnet build
-dotnet test Tests/Anserem.EmailProcessor.Tests.csproj
-dotnet run
+
+# прогнать тесты
+dotnet test
+
+# запустить утилиту
+dotnet run --project Anserem.EmailProcessor.csproj
 ```
+
+> `--project` обязателен, потому что в решении два проекта (основной и тестовый) — без него `dotnet run` не поймёт, что запускать.
+> Альтернатива: `cd Anserem.EmailProcessor && dotnet run` (из папки основного проекта).
 
 Утилита последовательно запросит адреса **To** и **Copy** (разделитель — `;`) и выведет результат.
 
@@ -192,6 +201,7 @@ f.patit@buisness.com
 To: q.qweshnikov@batut.com; w.petrov@alfa.com;
 Copy: f.patit@buisness.com; v.vladislavovich@alfa.com;
 ```
+
 
 ### Обработка ошибок
 
