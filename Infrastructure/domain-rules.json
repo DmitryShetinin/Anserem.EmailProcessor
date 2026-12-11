@@ -1,0 +1,17 @@
+[
+  {
+    "domain": "tbank.ru",
+    "excludedAddresses": ["i.ivanov@tbank.ru"],
+    "replacementAddresses": ["t.tbankovich@tbank.ru", "v.veronickovna@tbank.ru"]
+  },
+  {
+    "domain": "alfa.com",
+    "excludedAddresses": ["s.sergeev@alfa.com", "a.andreev@alfa.com"],
+    "replacementAddresses": ["v.vladislavovich@alfa.com"]
+  },
+  {
+    "domain": "vtb.ru",
+    "excludedAddresses": [],
+    "replacementAddresses": ["a.aleksandrov@vtb.ru"]
+  }
+]
