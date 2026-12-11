@@ -172,20 +172,7 @@ Anserem.EmailProcessor/
 dotnet build && dotnet test && dotnet run --project Anserem.EmailProcessor.csproj
 ```
 
-### Или по шагам
 
-```bash
-# из корня репозитория
-
-# собрать всё решение (основной проект + тестовый)
-dotnet build
-
-# прогнать тесты
-dotnet test
-
-# запустить утилиту
-dotnet run --project Anserem.EmailProcessor.csproj
-```
 
 > `--project` обязателен, потому что в решении два проекта (основной и тестовый) — без него `dotnet run` не поймёт, что запускать.
 > Альтернатива: `cd Anserem.EmailProcessor && dotnet run` (из папки основного проекта).
